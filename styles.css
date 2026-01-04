@@ -1,0 +1,64 @@
+/* Styles to recreate the Arabic table from the image */
+*{box-sizing:border-box}
+:root{
+  --bg: #f4fbff;
+  --text: #0f1724;
+  --border: #c0d6e4;
+  --primary: #0d47a1;
+  --muted: #e3f2fd;
+  --accent: #00796b;
+  --cell-bg: #ffffff;
+}
+body{
+  font-family: 'Tajawal', Tahoma, Arial, sans-serif;
+  background:var(--bg);
+  padding:28px;
+  color:var(--text);
+}
+.table-container{
+  max-width:780px;
+  margin:18px auto;
+  direction:rtl;
+}
+.styled-table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+  table-layout:fixed;
+}
+.styled-table th,
+.styled-table td{
+  padding:18px 14px;
+  text-align:center;
+  vertical-align:middle;
+  border-left:1px solid var(--border);
+  border-right:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.styled-table thead tr.top-head th{
+  background:var(--primary);
+  color:#fff;
+  font-weight:700;
+  font-size:18px;
+}
+.styled-table thead tr.sub-head th{
+  background:var(--muted);
+  color:var(--text);
+  font-weight:600;
+  font-size:16px;
+}
+.styled-table tbody td{
+  background:var(--cell-bg);
+  font-size:16px;
+}
+.col-num{width:90px}
+.col-name{width:60%}
+.col-male,.col-female{width:100px}
+.check{font-size:26px;color:var(--accent)}
+.styled-table thead tr.top-head th:first-child{border-top-right-radius:8px}
+.styled-table thead tr.top-head th:last-child{border-top-left-radius:8px}
+.styled-table tbody tr:last-child td:first-child{border-bottom-right-radius:8px}
+.styled-table tbody tr:last-child td:last-child{border-bottom-left-radius:8px}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <title>جدول</title>
+  </head>
+  <body>
+    <div class="table-container">
+      <table class="styled-table">
+        <thead>
+          <tr class="top-head">
+            <th class="col-num" rowspan="2">الرقم</th>
+            <th class="col-name" rowspan="2">الاسم</th>
+            <th class="col-type" colspan="2">النوع</th>
+          </tr>
+          <tr class="sub-head">
+            <th class="col-male">ذكر</th>
+            <th class="col-female">أنثى</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-num">1</td>
+            <td class="col-name">حمدي</td>
+            <td class="col-male check">✓</td>
+            <td class="col-female"></td>
+          </tr>
+          <tr>
+            <td class="col-num">2</td>
+            <td class="col-name">رشا</td>
+            <td class="col-male"></td>
+            <td class="col-female check">✓</td>
+          </tr>
+          <tr>
+            <td class="col-num">3</td>
+            <td class="col-name">ابراهيم</td>
+            <td class="col-male check">✓</td>
+            <td class="col-female"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
